@@ -12,6 +12,7 @@ import PropertyDetailsPage from './components/pages/Property/PropertyDetailsPage
 import WishlistPage from './components/pages/Wishlist/WishlistPage'
 import './styles/globals.css'
 import './styles/components.css'
+import TermsAndConditions from './components/pages/TermsAndConditions/TermsAndConditions'
 
 function AppContent() {
   const { user, isAuthenticated } = useAuth()
@@ -65,6 +66,19 @@ function App() {
                   <Layout>
                     <ErrorBoundary>
                       <WishlistPage />
+                    </ErrorBoundary>
+                  </Layout>
+                }
+              />
+
+
+
+              <Route
+                path="/terms"
+                element={
+                  <Layout>
+                    <ErrorBoundary>
+                     <TermsAndConditions/>
                     </ErrorBoundary>
                   </Layout>
                 }
